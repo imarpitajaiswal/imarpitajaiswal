@@ -21,7 +21,7 @@ I build machine learning tools for operational decisions and retrieval systems f
 ## Experience
 
 - **Machine Learning Intern · Unified Mentor Private Limited** (Aug–Dec 2026) — Built case studies on delivery risk, dispatch data quality, buyer segmentation and profitability.
-- **[AI/ML Intern · QSkill](https://github.com/imarpitajaiswal/QSkill-AIML-Enterprise-Pipelines)** (completed Jul 2026) — Trained and evaluated a classifier using a stratified split and feature scaling.
+- **[AI/ML Intern · QSkill](https://github.com/imarpitajaiswal/QSkill-AIML-Enterprise-Pipelines)** (Jan–Jul 2026) — Trained and evaluated a classifier using a stratified split and feature scaling.
 - **[Python Development Intern · QSkill](https://github.com/imarpitajaiswal/QSkill-python-internship-projects)** (Jun–Jul 2026) — Built a Flask sentiment API, a regression workflow and a Gemini assistant with search tools.
 
 ## Tools I use
