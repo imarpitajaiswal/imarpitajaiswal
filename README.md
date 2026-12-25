@@ -1,245 +1,39 @@
-<h1 align="center">Arpita Jaiswal</h1>
+# Arpita Jaiswal
 
-<h3 align="center">
-AI Engineer • Generative AI • Agentic AI • Intelligent Automation
-</h3>
+**AI/ML Engineer · Python · Generative AI · Data Analytics**  
+Delhi, India · Open to fully remote roles and paid internships
 
-<p align="center">
-Building intelligent AI applications powered by <strong>Large Language Models (LLMs)</strong>,
-<strong>Agentic AI</strong>, <strong>Retrieval-Augmented Generation (RAG)</strong>, and modern Python
-backends to automate workflows, enhance knowledge discovery, and support intelligent decision-making.
-</p>
+I build machine learning tools for operational decisions and retrieval systems for document search. My projects explore questions like which shipment a dispatcher should review first, how to handle unreliable dates and when a document assistant should say it lacks evidence.
 
-<p align="center">
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  </a>
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/Generative_AI-FF6F61?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  </a>
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/imarpitajaiswal/) · [Technical writing](https://imarpitajaiswal.medium.com/)
 
-<p align="center">
-  <a href="https://github.com/imarpitajaiswal">
-    <img src="https://komarev.com/ghpvc/?username=imarpitajaiswal&label=Profile%20Views&color=6A5ACD&style=for-the-badge" />
-  </a>
+## Projects
 
----
+| Project | What to explore |
+| --- | --- |
+| [APL Logistics · Late delivery risk](https://github.com/imarpitajaiswal/apl-late-delivery-risk) | Compare three classifiers on pre-dispatch features. Change the risk threshold and inspect the review queue and missed delays. The demo uses 1,200 synthetic orders. |
+| [Document intelligence](https://github.com/imarpitajaiswal/enterprise-doc-intelligence) | Ask questions about one PDF using local embeddings, FAISS retrieval and a Groq model. |
+| [Nassau · Shipping routes](https://github.com/imarpitajaiswal/nassau-shipping-routes) | Inspect unusual dispatch dates using recorded, screened and scenario views. |
+| [Agentic RAG backend](https://github.com/imarpitajaiswal/enterprise-agentic-rag) | Trace a question through a FastAPI WebSocket, a two-step LangGraph workflow, Pinecone retrieval and Groq generation. |
+| [Parcl · Buyer segmentation](https://github.com/imarpitajaiswal/Parcl-Real-Estate-Intelligence-Demo) | Explore buyer features and clustering methods. The dashboard uses synthetic data and simulated segment labels. |
+| [Supply chain profitability](https://github.com/imarpitajaiswal/Supply-Chain-Profitability-Intelligence) | Compare weighted margins and discount scenarios by customer and product using a synthetic public demo. |
 
+## Experience
 
-## 👋 About Me
+- **Machine Learning Intern · Unified Mentor Private Limited** (Aug–Dec 2026) — Built case studies on delivery risk, dispatch data quality, buyer segmentation and profitability.
+- **[AI/ML Intern · QSkill](https://github.com/imarpitajaiswal/QSkill-AIML-Enterprise-Pipelines)** (completed Jul 2026) — Trained and evaluated a classifier using a stratified split and feature scaling.
+- **[Python Development Intern · QSkill](https://github.com/imarpitajaiswal/QSkill-python-internship-projects)** (Jun–Jul 2026) — Built a Flask sentiment API, a regression workflow and a Gemini assistant with search tools.
 
-I'm an AI Engineer passionate about building intelligent software that combines **Large Language Models (LLMs)**, **Agentic AI**, **Multi-Agent Systems**, **Retrieval-Augmented Generation (RAG)**, and **Machine Learning** to solve real-world problems. I enjoy exploring how modern AI can transform traditional software into systems capable of reasoning, retrieving knowledge, automating workflows, and supporting better decision-making.
+## Tools I use
 
-My work focuses on developing practical, production-inspired AI applications across domains such as **document intelligence**, **semantic search**, **enterprise knowledge management**, **computer vision**, **workflow automation**, **technical interview platforms**, and **intelligent business solutions**. Every project is designed to strengthen my understanding of scalable AI engineering while applying modern software development practices.
+- **Machine learning and analytics** — Python, pandas, NumPy, scikit-learn, SQL fundamentals, Plotly, Streamlit
+- **Retrieval and applications** — LangChain, LangGraph, Hugging Face, FAISS, Pinecone, FastAPI, Flask, Git
 
-I enjoy working across the complete AI application stack—from integrating foundation models and building Retrieval-Augmented Generation (RAG) pipelines to developing FastAPI backends, designing REST APIs, implementing vector databases, orchestrating AI workflows with LangChain and LangGraph, and deploying applications using Docker and cloud-native technologies.
+## Education
 
-I hold a **Master of Computer Applications (MCA)** with a specialization in **Artificial Intelligence & Machine Learning**. I'm continuously expanding my knowledge in **LLMOps**, **Model Context Protocol (MCP)**, **AI evaluation**, **multi-agent collaboration**, and **enterprise AI architectures**, while building projects that demonstrate practical engineering skills and modern AI development practices.
+- **MCA, Artificial Intelligence & Machine Learning** · Amity University Online · 2023–2025 · 8.50/10
+- **B.A. Programme, Computer Applications & Mathematics** · Kalindi College, University of Delhi · 2020–2023 · 8.56/10
 
-I believe the most impactful AI solutions combine strong software engineering principles with responsible AI development, creating applications that are scalable, maintainable, and capable of delivering meaningful value in real-world environments.
+## Further work
 
----
-
-# Featured Projects
-
-## 🚀 EAIOS — Enterprise Agentic AI Operating System
-
-A modular multi-agent orchestration framework designed to demonstrate intelligent workflow planning, reasoning, tool execution, and persistent memory management. The platform coordinates specialized AI agents to collaboratively solve complex business tasks through structured workflows and autonomous decision-making.
-
-**Key Highlights**
-- Multi-Agent Collaboration
-- Workflow Orchestration
-- Tool Calling
-- Stateful Memory
-- Modular Agent Architecture
-
-**Tech Stack:** LangGraph • FastAPI • Python • Google Gemini • Agentic AI
-
-**Repository:**  
-https://github.com/imarpitajaiswal/eaios-orchestration-engine
-
----
-
-## 🏢 Enterprise ERP Reconciliation Swarm
-
-A multi-agent AI system that simulates ERP reconciliation by autonomously identifying transaction discrepancies, analyzing exceptions, and generating actionable recommendations. The project demonstrates how intelligent agents can automate repetitive financial and operational workflows.
-
-**Key Highlights**
-- AI-driven Exception Analysis
-- Multi-Agent Workflow Engine
-- Financial Data Reconciliation
-- Autonomous Decision Support
-- RESTful Backend APIs
-
-**Tech Stack:** LangGraph • FastAPI • PostgreSQL • Python
-
-**Repository:**  
-https://github.com/imarpitajaiswal/enterprise-erp-reconciliation-swarm
-
----
-
-## 📄 Enterprise Document Intelligence
-
-An AI-powered document processing platform that combines OCR, Retrieval-Augmented Generation (RAG), and Large Language Models to extract, understand, and retrieve information from business documents. Designed to simplify enterprise knowledge discovery through natural language interactions.
-
-**Key Highlights**
-- OCR-based Document Processing
-- Intelligent Information Extraction
-- Semantic Search
-- Retrieval-Augmented Generation (RAG)
-- AI-powered Question Answering
-
-**Tech Stack:** OCR • Gemini • LangChain • FastAPI • Vector Search
-
-**Repository:**  
-https://github.com/imarpitajaiswal/enterprise-doc-intelligence
-
----
-
-## 🌍 Enterprise Multilingual Search
-
-A multilingual semantic search engine enabling users to retrieve relevant information across documents written in different languages using embeddings, vector search, and natural language understanding. Designed to improve global knowledge accessibility.
-
-**Key Highlights**
-- Cross-Language Information Retrieval
-- Semantic Search
-- Vector Embeddings
-- Multilingual NLP
-- Enterprise Knowledge Search
-
-**Tech Stack:** Python • NLP • Embeddings • Vector Search • LLMs
-
-**Repository:**  
-https://github.com/imarpitajaiswal/enterprise-multilingual-search
-
----
-
-## 🚚 Sovereign Logistics Architecture
-
-An AI-powered logistics intelligence platform that models supply chain planning, shipment workflows, and operational decision support. The project demonstrates how AI can optimize logistics processes through intelligent automation and scalable system design.
-
-**Key Highlights**
-- Supply Chain Intelligence
-- Workflow Automation
-- Route & Process Optimization
-- Decision Support
-- Scalable AI Architecture
-
-**Tech Stack:** Python • FastAPI • AI Workflows • Machine Learning
-
-**Repository:**  
-https://github.com/imarpitajaiswal/sovereign-logistics-architecture
-
----
-
-## 📹 IoT Edge Analytics
-
-A real-time computer vision application that performs object detection and edge analytics using YOLO and OpenCV. Built to demonstrate low-latency AI inference on edge devices with an interactive dashboard for monitoring detections.
-
-**Key Highlights**
-- Real-time Object Detection
-- Edge AI Inference
-- Computer Vision
-- Interactive Dashboard
-- Live Video Analytics
-
-**Tech Stack:** YOLOv8 • OpenCV • Streamlit • Python
-
-**Repository:**  
-https://github.com/imarpitajaiswal/iot-edge-analytics
-
----
-
-## 💻 Core Technologies
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### AI & Machine Learning
-- Python
-- Scikit-learn
-- Pandas
-- NumPy
-- OpenCV
-
-### Generative AI
-- OpenAI
-- Google Gemini
-- LangChain
-- LangGraph
-- LlamaIndex
-
-</td>
-
-<td valign="top" width="50%">
-
-### RAG & Search
-- Pinecone
-- FAISS
-- ChromaDB
-- Qdrant
-
-### Backend & Cloud
-- FastAPI
-- Flask
-- Docker
-- AWS
-- GitHub Actions
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 Current Focus
-
-I'm continuously expanding my expertise in enterprise AI systems and modern LLM engineering, with a strong emphasis on building production-ready applications.
-
-- 🤖 Designing **Multi-Agent AI Systems** using LangGraph and Agentic AI workflows
-
-- 📚 Building **Retrieval-Augmented Generation (RAG)** applications for enterprise knowledge retrieval
-
-- 🔗 Exploring the **Model Context Protocol (MCP)** ecosystem for interoperable AI agents
-
-- ⚙️ Implementing **LLMOps** practices for deployment, monitoring, and evaluation
-
-- 📄 Developing **Document Intelligence** solutions powered by OCR, semantic search, and Large Language Models
-
-- 🌍 Building **Multilingual AI** applications using embeddings and vector search
-
-- ☁️ Creating scalable AI backends with **FastAPI**, **Docker**, and cloud-native development practices
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/imarpitajaiswal">LinkedIn</a> •
-  <a href="https://github.com/imarpitajaiswal">GitHub</a> •
-  <a href="https://arpita-portfolio-puce.vercel.app">Portfolio</a> •
-  <a href="https://medium.com/@imarpitajaiswal">Medium</a> •
-  <a href="https://x.com/imarpitajaiswal">X</a> •
-  <a href="mailto:jaiswalarpita222@gmail.com">Email</a>
-</p>
-
-<p align="center">
-Building practical AI applications using <b>Generative AI</b>, <b>Machine Learning</b>, and <b>modern software engineering</b>.
-</p>
+[Computer vision](https://github.com/imarpitajaiswal/iot-edge-analytics) · [Multilingual search](https://github.com/imarpitajaiswal/enterprise-multilingual-service) · [AI travel planner](https://github.com/imarpitajaiswal/ai-travel-planner) · [Conversation orchestration](https://github.com/imarpitajaiswal/eaios-orchestration-engine) · [ERP reconciliation](https://github.com/imarpitajaiswal/enterprise-erp-reconciliation-swarm) · [Logistics architecture](https://github.com/imarpitajaiswal/sovereign-logistics-architecture)
