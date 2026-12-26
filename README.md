@@ -322,7 +322,7 @@ The linked repositories describe their implemented scope, demo data, test covera
 <p align="center">
   <a href="https://www.linkedin.com/in/imarpitajaiswal/">LinkedIn</a> •
   <a href="https://github.com/imarpitajaiswal">GitHub</a> •
-  <a href="https://arpita-portfolio-puce.vercel.app">Portfolio</a> •
+  <a href="https://tinyurl.com/imarpitajaiswal">Portfolio</a> •
   <a href="https://medium.com/@imarpitajaiswal">Medium</a> •
   <a href="https://x.com/imarpitajaiswal">X</a>
 </p>
