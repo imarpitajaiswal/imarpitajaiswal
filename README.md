@@ -7,7 +7,16 @@ I build machine learning tools for operational decisions and retrieval systems f
 
 [LinkedIn](https://www.linkedin.com/in/imarpitajaiswal/) · [Technical writing](https://imarpitajaiswal.medium.com/)
 
-## Projects
+## Generative AI projects
+
+| Project | Current scope |
+| --- | --- |
+| [AI Talent Engine](https://github.com/imarpitajaiswal/ai-talent-engine) | Interview practice prototype with LangGraph interviewer/evaluator nodes and FastAPI WebSockets. |
+| [AI Travel Planner](https://github.com/imarpitajaiswal/ai-travel-planner) | Four-stage LangGraph travel workflow with search tools and PostgreSQL checkpoints. |
+| [EAIOS](https://github.com/imarpitajaiswal/eaios-orchestration-engine) | Next.js and FastAPI conversation prototype with JWT authentication and in-memory checkpoints. |
+| [ERP Reconciliation Swarm](https://github.com/imarpitajaiswal/enterprise-erp-reconciliation-swarm) | Agent routing and Pinecone policy retrieval using simulated invoice records. |
+
+## Machine learning, retrieval and analytics projects
 
 | Project | What to explore |
 | --- | --- |
